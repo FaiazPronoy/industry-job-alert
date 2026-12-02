@@ -1,10 +1,10 @@
 {
 "board_messages": [
-67,
-68,
-69,
-70,
-71
+72,
+73,
+74,
+75,
+76
 ],
 "items": {
 "001d6b877c1d827ed565": {
@@ -260,7 +260,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -687,7 +687,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -1451,7 +1451,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -1461,6 +1461,23 @@
 "title": "PROBATIONARY OFFICER",
 "url": "https://www.uttarabank-bd.com/career-category/19/probationary-officer"
 },
+"9525157df9f09c1c2135": {
+"baseline": false,
+"category": "Business",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"org": "Unilever",
+"page": "https://careers.unilever.com/en/location/bangladesh-jobs/34155/1210997/2",
+"reminded": [],
+"title": "Assistant Manager- Distribution Planning Mumbai, Maharashtra",
+"url": "https://careers.unilever.com/en/job/mumbai/assistant-manager-distribution-planning/34155/102723395584"
+},
 "969350dda46513ac22ce": {
 "baseline": true,
 "category": "Business",
@@ -1468,7 +1485,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -1509,6 +1526,23 @@
 "reminded": [],
 "title": "Recruitment of Legal Advisor",
 "url": "https://www.rupalibank.com.bd/download.php?file=20240229050243-45788.pdf"
+},
+"9a609f3df31298e84cc5": {
+"baseline": false,
+"category": "Tech",
+"deadline": "2026-12-25",
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"org": "Dynamic Solution Innovators",
+"page": "https://app.hrythmic.com/recruit/openings/company/dsinnovators/",
+"reminded": [],
+"title": "Senior DevOps Engineer",
+"url": "https://app.hrythmic.com/recruit/openings/1744097f-9556-4bb8-a406-b7eff6a1c57d/"
 },
 "9c9285d9ea75b2b76ca8": {
 "baseline": true,
@@ -1657,6 +1691,23 @@
 "title": "Business Development Specialist (Photo Retouching)",
 "url": "https://riseuplabs.com/jobs/post-production-business-development-specialist/"
 },
+"ac57e13d5a9f8717d6ed": {
+"baseline": false,
+"category": "Tech",
+"deadline": "2026-12-15",
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"org": "Vivasoft",
+"page": "https://vivasoftltd.com/career/",
+"reminded": [],
+"title": "Open Position - Android Developer (Java & Kotlin)",
+"url": "https://app.novara.com.my/jobs/android-developer-java-kotlin-da8181ad"
+},
 "ad38345476cf9ba6c0b0": {
 "baseline": true,
 "category": "Career page update",
@@ -1729,7 +1780,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -1804,6 +1855,22 @@
 "reminded": [],
 "title": "Backend Developer",
 "url": "https://pridesys.com/jobs/backend-developer/"
+},
+"bcfb72e4e735faf48c75": {
+"baseline": false,
+"category": "Tech",
+"deadline": null,
+"digested": true,
+"first_seen": "2026-12-02",
+"last_seen": "2026-12-02",
+"latest_date": "2026-12-16",
+"level": "strong",
+"notified": true,
+"org": "Brain Station 23",
+"page": "https://brainstation-23.easy.jobs/",
+"reminded": [],
+"title": "IT Support Engineer",
+"url": "https://brainstation-23.easy.jobs/kpkemtgwvz-it-support-engineer"
 },
 "befa529ea7497f963baa": {
 "baseline": true,
@@ -1959,7 +2026,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -2222,7 +2289,7 @@
 "detail_checked": 2,
 "digested": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-29",
+"last_seen": "2026-12-02",
 "latest_date": null,
 "level": "strong",
 "notified": true,
@@ -2285,7 +2352,7 @@
 },
 "last_digest": null,
 "last_manual": "2026-11-29",
-"last_run": "2026-12-01T21:37:06.070561+00:00",
+"last_run": "2026-12-02T17:35:14.261584+00:00",
 "rules_version": 4,
 "sources": {
 "https://akijresource.com/job-openings": {
@@ -2312,7 +2379,7 @@
 "https://app.hrythmic.com/recruit/openings/company/dsinnovators/": {
 "alerted": false,
 "baselined": true,
-"count": 6,
+"count": 7,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -2324,11 +2391,11 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 6,
-"last_ok": "2026-11-29",
+"fails": 0,
+"last_ok": "2026-12-02",
 "no_vacancy": false,
 "org": "IDLC Finance",
-"state": "timeout",
+"state": "ok",
 "zero_runs": 0
 },
 "https://apsissolutions.com/career/": {
@@ -2356,7 +2423,7 @@
 "https://brainstation-23.easy.jobs/": {
 "alerted": false,
 "baselined": true,
-"count": 4,
+"count": 5,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -2368,7 +2435,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 1,
+"fails": 2,
 "last_ok": "2026-12-01",
 "no_vacancy": false,
 "org": "AB Bank",
@@ -2652,7 +2719,7 @@
 "alerted": false,
 "baselined": false,
 "count": 0,
-"fails": 15,
+"fails": 16,
 "org": "Skill Jobs",
 "state": "blocked",
 "zero_runs": 0
@@ -2693,7 +2760,7 @@
 "https://vivasoftltd.com/career/": {
 "alerted": false,
 "baselined": true,
-"count": 3,
+"count": 1,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -2836,7 +2903,7 @@
 "https://www.communitybankbd.com/career/": {
 "alerted": false,
 "baselined": true,
-"count": 9,
+"count": 1,
 "fails": 0,
 "last_ok": "2026-12-02",
 "no_vacancy": false,
@@ -3045,11 +3112,11 @@
 "alerted": false,
 "baselined": true,
 "count": 7,
-"fails": 6,
-"last_ok": "2026-11-29",
+"fails": 0,
+"last_ok": "2026-12-02",
 "no_vacancy": false,
 "org": "Uttara Bank",
-"state": "blocked",
+"state": "ok",
 "zero_runs": 0
 },
 "https://www.wedevs.com/career/": {
