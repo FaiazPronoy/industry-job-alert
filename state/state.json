@@ -1,10 +1,10 @@
 {
 "board_messages": [
-77,
-78,
-79,
-80,
-81
+82,
+83,
+84,
+85,
+86
 ],
 "items": {
 "001d6b877c1d827ed565": {
@@ -1481,6 +1481,23 @@
 "title": "People Operations Associate",
 "url": "https://career.cefalo.com/"
 },
+"8babc6b75086850fd50b": {
+"baseline": false,
+"category": "Business",
+"deadline": null,
+"detail_checked": 2,
+"digested": true,
+"first_seen": "2026-12-04",
+"last_seen": "2026-12-04",
+"latest_date": null,
+"level": "strong",
+"notified": true,
+"org": "Unilever",
+"page": "https://careers.unilever.com/en/location/bangladesh-jobs/34155/1210997/2",
+"reminded": [],
+"title": "Senior Finance Executive Gāndhīdhām, Gujarat",
+"url": "https://careers.unilever.com/en/job/gandhidham/senior-finance-executive/34155/102852309232"
+},
 "8ceda05276a37a865f70": {
 "baseline": true,
 "category": "Career page update",
@@ -2502,7 +2519,7 @@
 },
 "last_digest": null,
 "last_manual": "2026-11-29",
-"last_run": "2026-12-03T19:39:32.740184+00:00",
+"last_run": "2026-12-04T10:20:20.599789+00:00",
 "rules_version": 4,
 "sources": {
 "https://akijresource.com/job-openings": {
@@ -2585,7 +2602,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 3,
+"fails": 4,
 "last_ok": "2026-12-01",
 "no_vacancy": false,
 "org": "AB Bank",
@@ -2683,7 +2700,7 @@
 "https://ebl.bdjobs.com/Default.asp": {
 "alerted": false,
 "baselined": true,
-"count": 2,
+"count": 1,
 "fails": 0,
 "last_ok": "2026-12-04",
 "no_vacancy": false,
@@ -2869,7 +2886,7 @@
 "alerted": false,
 "baselined": false,
 "count": 0,
-"fails": 17,
+"fails": 18,
 "org": "Skill Jobs",
 "state": "blocked",
 "zero_runs": 0
@@ -3087,11 +3104,11 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 0,
+"fails": 1,
 "last_ok": "2026-12-04",
 "no_vacancy": false,
 "org": "Grameenphone",
-"state": "ok",
+"state": "browser_error",
 "zero_runs": 0
 },
 "https://www.mblbd.com/home/mblcareer": {
