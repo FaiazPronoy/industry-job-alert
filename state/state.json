@@ -1,10 +1,10 @@
 {
 "board_messages": [
-92,
-93,
-94,
-95,
-96
+97,
+98,
+99,
+100,
+101
 ],
 "items": {
 "001d6b877c1d827ed565": {
@@ -2553,7 +2553,7 @@
 },
 "last_digest": null,
 "last_manual": "2026-11-29",
-"last_run": "2026-12-05T01:54:50.250055+00:00",
+"last_run": "2026-12-05T10:54:28.325806+00:00",
 "rules_version": 4,
 "sources": {
 "https://akijresource.com/job-openings": {
@@ -2592,7 +2592,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 1,
+"fails": 2,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "org": "IDLC Finance",
@@ -2636,7 +2636,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 6,
+"fails": 7,
 "last_ok": "2026-12-01",
 "no_vacancy": false,
 "org": "AB Bank",
@@ -2822,7 +2822,7 @@
 "alerted": false,
 "baselined": true,
 "count": 0,
-"fails": 1,
+"fails": 2,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "org": "Nascenia",
@@ -2877,11 +2877,11 @@
 "alerted": false,
 "baselined": true,
 "count": 8,
-"fails": 1,
+"fails": 0,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "org": "Riseup Labs",
-"state": "blocked",
+"state": "ok",
 "zero_runs": 0
 },
 "https://roxnor.com/career/": {
@@ -2920,7 +2920,7 @@
 "alerted": false,
 "baselined": false,
 "count": 0,
-"fails": 20,
+"fails": 21,
 "org": "Skill Jobs",
 "state": "blocked",
 "zero_runs": 0
@@ -3313,7 +3313,7 @@
 "alerted": false,
 "baselined": true,
 "count": 7,
-"fails": 1,
+"fails": 2,
 "last_ok": "2026-12-05",
 "no_vacancy": false,
 "org": "Uttara Bank",
